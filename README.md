@@ -1,16 +1,43 @@
-# React + Vite
+# Jeewantha — Creative Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A cinematic, dark "Batman" themed portfolio built with React, Vite and Tailwind CSS. Code meets design in Gotham.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Cinematic Batman theme with a light-mode toggle** — deep black surfaces, bat-signal glow, grain texture, grid backdrop and yellow accents; switch themes from the navbar (saved locally)
+- **Animated hero** — typewriter roles (including Full Stack Developer), floating particles, orbiting signal rings, oval scan-line portrait and scroll progress bar
+- **About** — a cinematic identity dossier with rotating orbits, barcode detail and design/engineering principles
+- **Skills** — animated progress bars revealed on scroll, plus a terminal-style stack card
+- **Work** — 12 case files with category filters, live keyword search, 3D tilt cards and a detail modal (source + live demo) for every project
+- **Case File Console** — search the archive like a bat-computer terminal, plus a live GitHub feed of the newest repositories with cached fallback
+- **Gallery** — lightbox for digital artworks with keyboard navigation and thumbnails
+- **Contact** — EmailJS-powered form with inline success/error states and copy-to-clipboard email
+- **Responsive & accessible** — mobile menu, reduced-motion support, keyboard-friendly overlays
 
-## React Compiler
+## Tech stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19 + Vite 8
+- Tailwind CSS 4
+- EmailJS
+- Google Fonts (Sora, DM Sans, JetBrains Mono)
 
-## Expanding the ESLint configuration
+## Getting started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev
+```
+
+Open the local URL printed by Vite.
+
+## Build
+
+```bash
+npm run build     # production build into dist/
+npm run preview   # serve the production build
+npm run lint      # run ESLint
+```
+
+## Contact
+
+[jayawardhanajeewantha@gmail.com](mailto:jayawardhanajeewantha@gmail.com) · [GitHub](https://github.com/JeewanthaJay)

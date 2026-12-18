@@ -2,9 +2,35 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Jeewantha | Portfolio</title>
+    <meta name="theme-color" content="#050506" />
+    <script>
+      try {
+        if (localStorage.getItem('portfolio-theme') === 'light') {
+          document.documentElement.dataset.theme = 'light';
+        }
+      } catch (e) {}
+    </script>
+    <meta
+      name="description"
+      content="Jeewantha Jayawardhana — Creative developer, UI/UX designer and digital artist from Sri Lanka. Code meets design in Gotham."
+    />
+    <meta property="og:title" content="Jeewantha | Creative Developer" />
+    <meta
+      property="og:description"
+      content="Software engineering undergrad, graphic designer and builder of things for the web."
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Sora:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Jeewantha | Creative Developer</title>
   </head>
   <body>
     <div id="root"></div>
